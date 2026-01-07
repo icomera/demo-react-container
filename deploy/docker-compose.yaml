@@ -1,0 +1,8 @@
+services:
+  mobiles:
+    image: mobiles:0.0.1
+    ports:
+      - "8080:80"
+    restart: unless-stopped
+    volumes:
+      - ./config.json:/usr/share/nginx/html/config.json

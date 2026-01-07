@@ -1,0 +1,11 @@
+.idea
+deploy
+node_modules
+build
+.git
+.gitignore
+Dockerfile
+.dockerignore
+.env
+npm-debug.log
+yarn-error.log
